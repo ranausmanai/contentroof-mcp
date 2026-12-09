@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.contentroof/mcp",
+  "description": "Generate finished narrated 1080p videos, 3D science simulations, data stories, and microdramas in 14 languages directly from Claude, ChatGPT, or Cursor.",
+  "version": "1.0.0",
+  "websiteUrl": "https://contentroof.com/mcp",
+  "repository": {
+    "url": "https://github.com/ranausmanai/contentroof-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://contentroof.com/mcp"
+    }
+  ]
+}
