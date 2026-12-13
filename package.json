@@ -1,0 +1,32 @@
+{
+  "name": "contentroof-mcp",
+  "version": "1.0.0",
+  "description": "MCP server bridge for ContentRoof (https://contentroof.com/mcp): generate finished narrated 1080p videos, real 3D science simulations, data stories, product films, and microdramas in 14 languages.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "contentroof-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "video-generation",
+    "ai-video",
+    "contentroof",
+    "youtube-shorts",
+    "instagram-reels",
+    "3d-simulations"
+  ],
+  "homepage": "https://contentroof.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ranausmanai/contentroof-mcp.git"
+  },
+  "license": "MIT"
+}
