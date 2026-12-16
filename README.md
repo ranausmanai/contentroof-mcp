@@ -1,4 +1,6 @@
 # ContentRoof MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ranausmanai-contentroof-mcp-95da23d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ranausmanai-contentroof-mcp-95da23d7)
+
 
 **Generate finished, narrated 1080p videos (explainers, 3D science simulations, data stories, product films, cartoons, and microdramas) directly from Claude, ChatGPT, Claude Code, Cursor, VS Code, or any MCP-compatible AI agent.**
 
